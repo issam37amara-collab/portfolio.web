@@ -1306,8 +1306,6 @@ border-radius: 4rem;
 }
 
 /* Custom cursor is hidden for mobile devices */
-<<<<<<< HEAD
-=======
 
 /*=============== INTRO (GSAP LOGO ANIMATION) ===============*/
 .intro {
@@ -1348,4 +1346,3 @@ border-radius: 4rem;
     display: none;
   }
 }
->>>>>>> 012274c (Add GSAP logo intro animation)
