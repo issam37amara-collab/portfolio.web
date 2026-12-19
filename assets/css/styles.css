@@ -1306,3 +1306,46 @@ border-radius: 4rem;
 }
 
 /* Custom cursor is hidden for mobile devices */
+<<<<<<< HEAD
+=======
+
+/*=============== INTRO (GSAP LOGO ANIMATION) ===============*/
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  background-color: var(--body-color);
+  /* Failsafe: if the intro script never runs, release the page after 8s */
+  animation: introFailsafe 0s linear 8s forwards;
+}
+
+.intro__logo {
+  display: block;
+  width: min(62vw, 260px);
+  height: auto;
+  /* The logo artwork is black, so it is inverted to white on the dark background */
+  filter: invert(1);
+  /* Hidden until GSAP fades it in, so it never flashes */
+  opacity: 0;
+  will-change: transform, opacity;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+@keyframes introFailsafe {
+  to {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+/* Visitors who prefer reduced motion go straight to the website */
+@media (prefers-reduced-motion: reduce) {
+  .intro {
+    display: none;
+  }
+}
+>>>>>>> 012274c (Add GSAP logo intro animation)
